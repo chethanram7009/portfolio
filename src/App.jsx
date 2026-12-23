@@ -51,7 +51,7 @@ export default function App() {
               </div>
             </div>
             <figure className="hero__photo">
-              <img src={d.heroPhoto} alt="Portrait of Chethan V A at the TIGER Symposium, Sweden" />
+              <img src={d.heroPhoto} alt="Portrait of Chethan V A" />
             </figure>
           </div>
         </section>
