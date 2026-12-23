@@ -22,18 +22,19 @@ import sports2 from './assets/sports2.jpg';
 import sports3 from './assets/sports3.jpg';
 import sports4 from './assets/sports4.jpg';
 import sports5 from './assets/sports5.jpg';
+import headshot from './assets/headshot.jpg';
 import graceBg from './assets/grace_bg.jpg';
 import graceDownscaling from './assets/grace_downscaling.jpg';
 
 export { graceBg, graceDownscaling };
-export const heroPhoto = tiger3;
+export const heroPhoto = headshot;
 
 export const profile = {
   name: 'Chethan V A',
   title: 'PhD Researcher in Water Research',
   affiliation: 'Interdisciplinary Centre for Water Research (ICWaR), Indian Institute of Science, Bangalore',
   tagline:
-    'Satellite gravimetry, ocean tide models and the water cycle — making Earth’s time-variable gravity field more reliable.',
+    'Satellite gravimetry, ocean tide models and the water cycle: making Earth’s time-variable gravity field more reliable.',
   email: 'chethanv@iisc.ac.in',
   cv: '/Chethan_V_A_Resume.pdf',
   links: {
